@@ -4,12 +4,12 @@
       "maintainer": "Sathiya Senpai",
       "oem": "OnePlus",
       "device": "OnePlus Nord 4",
-      "filename": "voltage-6.3-audi-20261116-1042-UNOFFICIAL.zip",
-      "download": "https://sourceforge.net/projects/vos-audi/files/VoltageOS-6.3/16.11.2026/voltage-6.3-audi-20261116-1042-UNOFFICIAL.zip/download",
-      "timestamp": 1794825577,
-      "md5": "528eeee32bddad0d30d06d3ef80269bc",
-      "size": 3258906796,
-      "version": "6.3"
+      "filename": "voltage-6.4-audi-20261126-0213-UNOFFICIAL.zip",
+      "download": "https://sourceforge.net/projects/vos-audi/files/VoltageOS-6.3/26.11.2026/voltage-6.4-audi-20261126-0213-UNOFFICIAL.zip/download",
+      "timestamp": 1795658830,
+      "md5": "4bce7443898a670b87984edbec8e25be",
+      "size": 3314898567,
+      "version": "6.4"
     }
   ]
 }

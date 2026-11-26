@@ -128,3 +128,14 @@ g
 * Merged the August 2026 security patch.
 * Integrated Dolby audio support.
 * Added Basic Call Recorder (BCR).
+
+### Changelog
+**Date:** 26/11/2026
+- Fix spatial audio metallic noise when buffering or closing shorts
+- Fix android auto audio stutters and add dynamic wifi low latency mode for gaming, bt audio and android auto
+- Fix recognize text in Oplus Gallery
+- Port and add OCRScanner to Oplus Camera
+- Fix ProXDR in Oplus Gallery
+- Fix HDR in Google Photos
+- Make auto brightness adjust faster when turning the screen on
+- Other miscellaneous improvements

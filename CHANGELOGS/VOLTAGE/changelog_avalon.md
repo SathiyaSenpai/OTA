@@ -1,12 +1,23 @@
-## Voltage OS v6.3
+## Voltage OS v6.4
 
 **Status:** Unofficial
 
-**Security Patch:** October 2026
+**Security Patch:** November 2026
 
 **Maintainer:** SathiyaSenpai
 
 ### Device Changelog
+**Date:** 26/11/2026
+- Fix spatial audio metallic noise when buffering or closing shorts
+- Fix android auto audio stutters and add dynamic wifi low latency mode for gaming, bt audio and android auto
+- Fix recognize text in Oplus Gallery
+- Port and add OCRScanner to Oplus Camera
+- Fix ProXDR in Oplus Gallery
+- Fix HDR in Google Photos
+- Make auto brightness adjust faster when turning the screen on
+- Other miscellaneous improvements
+
+## VoltageOS v6.3 :: avalon
 **Date:** 16/11/2026
 - Added AI tools to Oplus Camera
 - Fixed vibration in Oplus Camera

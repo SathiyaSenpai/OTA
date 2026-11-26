@@ -4,12 +4,12 @@
       "maintainer": "Sathiya Senpai",
       "oem": "OnePlus",
       "device": "OnePlus Nord 4",
-      "filename": "voltage-6.3-avalon-20261116-1000-UNOFFICIAL.zip",
-      "download": "https://sourceforge.net/projects/vos-avalon/files/VoltageOS-6.3/16.11.2026/voltage-6.3-avalon-20261116-1000-UNOFFICIAL.zip/download",
-      "timestamp": 1794823157,
-      "md5": "83e103e710430eca8fb2d5276bbc7484",
-      "size": 3275451006,
-      "version": "6.3"
+      "filename": "voltage-6.4-avalon-20261126-0204-UNOFFICIAL.zip",
+      "download": "https://sourceforge.net/projects/vos-avalon/files/VoltageOS-6.3/26.11.2026/voltage-6.4-avalon-20261126-0204-UNOFFICIAL.zip/download",
+      "timestamp": 1795657278,
+      "md5": "2310f6e88d0a0e955544c701b4778464",
+      "size": 3322736895,
+      "version": "6.4"
     }
   ]
 }
