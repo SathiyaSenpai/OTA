@@ -1,8 +1,8 @@
-## Lunaris AOSP v3.13
+## Lunaris AOSP v3.14
 
 **Status:** Unofficial
 
-**Security Patch:** November 2026
+**Security Patch:** December 2026
 
 **Maintainer:** SathiyaSenpai
 
@@ -130,6 +130,14 @@ g
 * Added Basic Call Recorder (BCR).
 
 ### Changelog
+**Date:** 13/12/2026
+- Add AI Upscaler in Oplus Gallery
+- Fix Instagram reels spatial audio noise
+- Drop Pong Vibrator and Implement Livetaps Haptics
+- Improve Auto brightness in edge cases
+- Adjust status bar padding
+
+## Lunaris AOSP v3.13 :: audi
 **Date:** 26/11/2026
 - Fix spatial audio metallic noise when buffering or closing shorts
 - Fix android auto audio stutters and add dynamic wifi low latency mode for gaming, bt audio and android auto
