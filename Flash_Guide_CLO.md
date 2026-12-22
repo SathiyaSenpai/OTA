@@ -6,8 +6,8 @@
 • Unlocked bootloader
 • Latest `platform-tools` (adb and fastboot) from Google
 • Required base firmware for your device:
-  • Nord 4 (`avalon`): `CPH2661_16.0.5.1302(EX01)` see [Firmware Reference](https://github.com/SenpaiSource/android_device_oneplus_avalon/blob/lunaris-clo-17/proprietary-files.txt#L2)
-  • Ace 3V (`audi`): `PJF110_16.0.5.1001(CN01)` see [Firmware Reference](https://github.com/SenpaiSource/android_device_oneplus_audi/blob/lunaris-clo-17/proprietary-files.txt#L2)
+  • Nord 4 (`avalon`): `CPH2661_16.0.5.1302(EX01)` see [Firmware Releases](https://github.com/SathiyaSenpai/opn4-fw-repo/releases)
+  • Ace 3V (`audi`): `PJF110_16.0.5.1001(CN01)` see [Firmware Releases](https://github.com/SathiyaSenpai/opn4-fw-repo/releases)
 • ROM zip + all 4 images from the release folder: `boot.img`, `vendor_boot.img`, `recovery.img` and `dtbo.img`
 • GApps zip only if you flash the Vanilla build and want Google apps
 
