@@ -1,0 +1,26 @@
+{
+  "response": [
+    {
+      "maintainer": "SATHIYA_SENPAI",
+      "oem": "OnePlus",
+      "device": "audi",
+      "filename": "",
+      "download": "",
+      "timestamp": 0,
+      "md5": "",
+      "sha256": "",
+      "size": 0,
+      "version": "1.1",
+      "os_patch_level": "2026-12-01",
+      "os_sdk_level": 37,
+      "buildtype": "userdebug",
+      "forum": "",
+      "gapps": "yes",
+      "paypal": "https://github.com/sponsors/SathiyaSenpai",
+      "telegram": "https://telegram.me/sathiya_guild",
+      "dt": "https://github.com/SenpaiSource/android_device_oneplus_audi",
+      "common-dt": "https://github.com/SenpaiSource/android_device_oneplus_sm8650-common",
+      "kernel": "https://github.com/SenpaiSource/android_kernel_oneplus_sm8650"
+    }
+  ]
+}
